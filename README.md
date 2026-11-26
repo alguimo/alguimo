@@ -16,6 +16,12 @@ Collaborative web application for proposing names in a group and choosing one th
 
 *Java 17 · Spring Boot 3 · Angular 17 · PostgreSQL · Docker*
 
+### [How Long Without Raids](https://github.com/alguimo/howlongwithoutraids) ([Live site](https://alguimo.github.io/howlongwithoutraids/))
+
+Trilingual static web app tracking how long each Pokémon has gone without appearing in Pokémon GO raids and which rotations are upcoming, with zero backend in production and no runtime API calls from the browser. A daily GitHub Actions workflow runs the Python ETL pipeline against PostgreSQL 16 (persisted in GitHub Releases), exports a validated JSON snapshot, runs pytest and Vitest suites, and deploys to GitHub Pages.
+
+*Python · PostgreSQL 16 · Astro · TypeScript · Tailwind CSS · Docker · GitHub Actions*
+
 ### [Convertisseur WEDA](https://github.com/alguimo/xml-parser)
 
 Desktop utility that converts XML/ZIP patient exports from the French medical software WEDA into two-column A4 PDF reports in French, processing archives in memory without writing patient data to disk. It supports manual drag-and-drop and watched-folder conversion from the Windows system tray, and ships as an Inno Setup installer with SHA-256 verified background updates via GitHub Releases.
