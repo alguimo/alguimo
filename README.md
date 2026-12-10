@@ -39,4 +39,4 @@ Maintenance and deployment work on an existing agricultural cooperative website.
 - **Main stack:** Java, Spring Boot, SQL (PostgreSQL, MariaDB), JPA / Hibernate, Angular, TypeScript, Astro, HTML/CSS, Docker, Git.
 - **Data and scripting (ongoing training):** Python (pandas, NumPy, SciPy, lxml, BeautifulSoup4, ReportLab) and foundations of R and statistics.
 - **Previous product and web work:** Technical and editorial SEO, audience analytics (GA4, Looker Studio), CMP / GDPR, WordPress, Node.js, PHP.
-- **Languages:** Spanish (native), Catalan (C1), English (B2), French (B2).
+- **Languages:** Spanish (native), Catalan (C1), English (B2 · Cambridge First), French (B2 · DELF).
